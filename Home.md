@@ -1,2 +1,2 @@
-Welcome to the ReceiptManager wiki!
+## Welcome to the ReceiptManager wiki!
 | This is | at table|
