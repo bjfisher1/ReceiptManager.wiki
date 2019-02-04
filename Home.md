@@ -1,6 +1,9 @@
-## Welcome to the ReceiptManager wiki!
-| This is | at table|
-|---------+---------|
-| lots  \ | of   \  |
-| lots    | more    |
-|---------+---------|
++---------------+---------------+--------------------+
+| Fruit         | Price         | Advantages         |
++===============+===============+====================+
+| Bananas       | first line\   | first line\        |
+|               | next line     | next line          |
++---------------+---------------+--------------------+
+| Bananas       | first line\   | first line\        |
+|               | next line     | next line          |
++---------------+---------------+--------------------+
